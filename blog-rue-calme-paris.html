@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('consent', 'default', { 'analytics_storage': 'denied' });
+        gtag('js', new Date());
+        gtag('config', 'G-J0BQ3BMYLE');
+
+        window.addEventListener('load', function () {
+            var s = document.createElement('script');
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-J0BQ3BMYLE';
+            s.async = true;
+            document.head.appendChild(s);
+        });
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rue calme à Paris : quel type de rue choisir ? | Blog AuKLM</title>
+    <meta name="description" content="Boulevards, ponts, quais et places sont 3 à 4 fois plus souvent bruyants qu'une rue ordinaire. Analyse du score de calme de 3 946 rues de Paris.">
+    <meta property="og:title" content="Rue calme à Paris : quel type de rue choisir ?">
+    <meta property="og:description" content="Boulevard, villa, impasse, quai ? Ce que disent les scores de calme de 3 946 rues parisiennes, par type de voie.">
+    <meta property="og:image" content="https://auklm.app/graphique-types-de-voie.png">
+    <meta property="og:url" content="https://auklm.app/blog-rue-calme-paris.html">
+    <link rel="canonical" href="https://auklm.app/blog-rue-calme-paris.html">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap"></noscript>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Rue calme à Paris : boulevard, villa ou impasse, quel type de rue choisir ?",
+        "url": "https://auklm.app/blog-rue-calme-paris.html",
+        "datePublished": "2026-11-04",
+        "image": "https://auklm.app/graphique-types-de-voie.png",
+        "publisher": { "@type": "Organization", "name": "AuKLM" },
+        "mainEntityOfPage": "https://auklm.app/blog-rue-calme-paris.html"
+    }
+    </script>
+
+    <style>
+        .container { max-width: 700px; }
+        h1 { color: var(--teal); font-size: clamp(1.6rem, 4.5vw, 2.2rem); margin-bottom: 8px; line-height: 1.3; }
+        .post-date { font-size: 0.85rem; opacity: 0.6; margin-bottom: 25px; }
+        .article-body { font-size: 1rem; line-height: 1.75; }
+        .article-body h3 { color: var(--teal); margin-top: 30px; font-size: 1.15rem; }
+        .article-body a { color: var(--teal); }
+        .article-body a.btn-main { color: var(--navy); }
+        .article-body ol, .article-body ul { padding-left: 20px; }
+        .article-body li { margin-bottom: 6px; }
+        .back-link { display: inline-block; margin-bottom: 25px; color: var(--teal); text-decoration: none; font-size: 0.9rem; }
+
+        .rank-mini {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0 25px;
+        }
+        .rank-mini li {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            margin-bottom: 5px;
+            background: rgba(255,255,255,0.04);
+            font-size: 0.95rem;
+        }
+        .rank-mini.calme li .score { color: #5DCAA5; font-weight: 600; white-space: nowrap; }
+        .rank-mini.bruyant li .score { color: #F0997B; font-weight: 600; white-space: nowrap; }
+
+        .table-wrap { overflow-x: auto; margin: 15px 0 25px; }
+        .data-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+        .data-table th, .data-table td { padding: 8px 6px; text-align: right; border-bottom: 1px solid rgba(168, 218, 220, 0.15); }
+        .data-table th:first-child, .data-table td:first-child { text-align: left; }
+        .data-table th { color: var(--teal); font-weight: 600; font-size: 0.85rem; }
+        .data-table tr.axe td:last-child { color: #F0997B; font-weight: 600; }
+    </style>
+</head>
+<body>
+
+    <div id="cookie-banner">
+        <p>🍪 <strong>AuKLM respecte votre calme.</strong> Nous utilisons des cookies pour analyser l'audience et améliorer votre expérience.</p>
+        <div class="cookie-actions">
+            <button class="btn-cookie-accept" onclick="acceptCookies()">Tout accepter</button>
+            <button class="btn-cookie-deny" onclick="denyCookies()">Continuer sans accepter</button>
+        </div>
+    </div>
+
+    <div id="burger-menu" onclick="toggleMenu()">
+        <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+    </div>
+
+    <div id="menu-overlay">
+        <a href="index.html">🏠 Accueil</a>
+        <a href="carte-calme-paris.html">🗺️ Carte du calme</a>
+        <a href="carte.html">📍 CartoKLM</a>
+        <a href="blog.html">📝 Blog</a>
+        <a href="faq.html">❓ FAQ</a>
+        <a href="bruit-prevention-sante.html">🏥 Prévention</a>
+        <a href="ressources.html">🔗 Ressources</a>
+        <a href="contact.html">✉️ Contact</a>
+        <div class="menu-close" onclick="toggleMenu()">Fermer</div>
+    </div>
+
+    <div class="container" role="main">
+        <a href="blog.html" class="back-link">← Retour au blog</a>
+
+        <h1>Rue calme à Paris : boulevard, villa ou impasse, quel type de rue choisir ?</h1>
+        <p class="post-date">4 novembre 2026</p>
+
+        <div class="article-body">
+
+<p><img src="graphique-types-de-voie.png" alt="Part des voies parisiennes avec un score de calme inférieur à 80 sur 100, par type de voie : 32 % des ponts, 28 % des boulevards, 23 % des quais, 22 % des places, contre 7 % des rues" style="max-width: 100%; height: auto; border-radius: 12px; border: 1px solid rgba(168, 218, 220, 0.2);"></p>
+
+<p>Quand on cherche une rue calme à Paris, on se fie souvent à son type : « une impasse, ça doit être tranquille », « un boulevard, c'est forcément bruyant ». Est-ce vrai ? Nous avons regroupé les <strong>3 946 rues</strong> de notre <a href="carte-calme-paris.html">carte du calme</a> selon leur type (rue, avenue, boulevard, place, quai, pont, villa, impasse, passage, square, cité) et comparé leurs scores. Voici ce que les données montrent, et ce qu'elles ne disent pas.</p>
+
+<h3>Les grands axes sont bien plus souvent bruyants</h3>
+
+<p>Pour chaque type de voie, nous avons calculé le score moyen et la part des voies qui obtiennent <strong>moins de 80 sur 100</strong> (colonne « Sous 80 »), un score que l'on peut considérer comme nettement dégradé :</p>
+
+<div class="table-wrap">
+<table class="data-table">
+    <thead>
+        <tr><th>Type de voie</th><th>Voies</th><th>Score moyen</th><th>Sous 80</th></tr>
+    </thead>
+    <tbody>
+        <tr class="axe"><td>Pont</td><td>31</td><td>82,8</td><td>32 %</td></tr>
+        <tr class="axe"><td>Boulevard</td><td>112</td><td>83,1</td><td>28 %</td></tr>
+        <tr class="axe"><td>Quai</td><td>52</td><td>85,6</td><td>23 %</td></tr>
+        <tr class="axe"><td>Place</td><td>232</td><td>87,4</td><td>22 %</td></tr>
+        <tr><td>Cité</td><td>35</td><td>89,1</td><td>14 %</td></tr>
+        <tr><td>Avenue</td><td>305</td><td>92,1</td><td>9 %</td></tr>
+        <tr><td>Rue</td><td>2 873</td><td>92,3</td><td>7 %</td></tr>
+        <tr><td>Passage</td><td>74</td><td>93,9</td><td>8 %</td></tr>
+        <tr><td>Impasse</td><td>51</td><td>94,0</td><td>4 %</td></tr>
+        <tr><td>Villa</td><td>61</td><td>95,2</td><td>3 %</td></tr>
+        <tr><td>Square</td><td>45</td><td>95,3</td><td>2 %</td></tr>
+    </tbody>
+</table>
+</div>
+
+<p>Un pont, un boulevard, un quai ou une place a <strong>environ trois à quatre fois plus de chances</strong> d'obtenir un score inférieur à 80 qu'une rue ordinaire : 22 à 32 % contre 7 %. Cela correspond à ce qu'on attend : ce sont des axes de circulation, des carrefours ou des lieux animés. Parmi les types qui comptent plus de 100 voies, ce sont les boulevards qui ont le score moyen le plus bas, à 83,1.</p>
+
+<h3>Villas, impasses, squares : une légère avance</h3>
+
+<p>À l'autre bout du classement, les villas, les impasses, les passages et les squares affichent des scores moyens un peu plus élevés qu'une rue ordinaire (94 à 95 contre 92,3) et très peu de mauvaises surprises : seulement 2 à 4 % des squares, villas et impasses passent sous la barre des 80.</p>
+
+<p><strong>Une précaution :</strong> ces petites voies sont souvent très courtes, et notre méthode ne peut pas toujours les mesurer de façon fiable (elles sont signalées en pointillés sur la carte). Parmi les 61 villas, seules 14 ont un score jugé fiable, et 5 parmi les 51 impasses. L'avantage est réel dans les données, mais modeste, et à prendre avec prudence. En ne gardant que les voies au score fiable, le classement des grands types reste le même : ponts 81,1, boulevards 82,7, quais 85,2, places 85,5, contre 92,2 pour les rues.</p>
+
+<h3>Le type ne fait pas la rue</h3>
+
+<p>Le résultat le plus important est peut-être celui-ci : <strong>le type de voie ne suffit pas à prédire le calme</strong>.</p>
+
+<ul>
+    <li>Sur les 379 voies qui obtiennent moins de 80, <strong>212 sont de simples « rues »</strong>, soit plus de la moitié. Il y a tout simplement beaucoup plus de rues que de boulevards.</li>
+    <li>À l'inverse, 46 % des rues obtiennent 95 ou plus.</li>
+    <li>Les avenues sont aussi calmes que les rues en moyenne (92,1 contre 92,3), mais avec de gros écarts : l'avenue d'Italie est à 49,1 et l'avenue de la Porte d'Auteuil à 55,9, alors que l'avenue Ibsen et l'avenue de Saint-Cloud atteignent 100.</li>
+</ul>
+
+<p>Quelques exceptions illustrent bien ce point, parmi les voies dont le score est fiable. Des <strong>rues</strong> parmi les plus bruyantes :</p>
+
+<ul class="rank-mini bruyant">
+    <li><span>Rue Belgrand</span><span class="score">50,0 / 100</span></li>
+    <li><span>Rue du Faubourg Saint-Martin</span><span class="score">58,9 / 100</span></li>
+    <li><span>Rue Montmartre</span><span class="score">61,6 / 100</span></li>
+    <li><span>Rue Réaumur</span><span class="score">61,8 / 100</span></li>
+    <li><span>Rue Oberkampf</span><span class="score">63,1 / 100</span></li>
+</ul>
+
+<p>Et à l'inverse, des <strong>boulevards</strong> calmes :</p>
+
+<ul class="rank-mini calme">
+    <li><span>Boulevard Jules Sandeau</span><span class="score">100 / 100</span></li>
+    <li><span>Boulevard des Frères Voisin</span><span class="score">100 / 100</span></li>
+    <li><span>Boulevard Carnot</span><span class="score">100 / 100</span></li>
+</ul>
+
+<p>Même chose pour les places : la place des Vosges obtient 99,5, quand la place de la Bastille est à 40,3. Et pour les ponts : le pont de Bir-Hakeim est à 97,4, le pont Saint-Michel à 44,8.</p>
+
+<h3>Comment choisir, alors ?</h3>
+
+<ul>
+    <li><strong>Ne vous fiez pas au nom de la voie.</strong> Un boulevard, un quai ou un pont est un signal d'alerte, pas une certitude. Une « rue » n'est pas une garantie.</li>
+    <li><strong>Regardez la rue elle-même.</strong> Sur la <a href="carte-calme-paris.html">carte du calme</a>, tapez son nom dans la recherche pour voir son score, et regardez celui des rues voisines.</li>
+    <li><strong>Un pas de côté change beaucoup.</strong> Le score tient compte de la proximité des grands axes, des bars, des marchés et de la végétation : une rue à 100 m d'un boulevard n'est pas pénalisée comme une rue qui le borde.</li>
+    <li><strong>Allez sur place.</strong> Une estimation n'est pas une mesure. Passez à plusieurs heures, un soir de semaine et un week-end, fenêtres ouvertes.</li>
+</ul>
+
+<h3>La méthode, en bref</h3>
+
+<p>Le type de voie est déduit du premier mot de son nom (« Boulevard », « Quai », « Villa »…). Les scores viennent de la <a href="carte-calme-paris.html">carte du calme</a>, qui croise les cartes de bruit routier et ferroviaire de Bruitparif, la vie nocturne, les marchés et la végétation. C'est un <strong>score estimé à partir de données ouvertes, pas un relevé de terrain</strong>, et il ne remplace pas votre ressenti. Pour comprendre le calcul en détail, lisez <a href="blog-carte-calme-paris.html">notre article sur les 4 000 rues parisiennes</a>. Pour comparer les quartiers, voyez <a href="blog-arrondissements-calmes.html">le classement des arrondissements</a>, et si vous cherchez le bon moment pour faire vos courses, <a href="blog-quand-faire-son-marche.html">notre article sur les marchés</a>.</p>
+
+<p style="text-align: center; margin-top: 25px;"><a href="carte-calme-paris.html" class="btn-main" style="display: inline-block;">Chercher ma rue sur la carte du calme</a></p>
+
+<hr style="border-color: rgba(168, 218, 220, 0.15); margin: 30px 0;">
+
+<p style="font-size: 0.9rem; opacity: 0.75;"><em>AuKLM est un projet citoyen indépendant, gratuit et sans publicité. Sources : Bruitparif, OpenStreetMap, Ville de Paris/Paris Data — toutes sous licence ouverte.</em></p>
+
+        </div>
+
+        <div style="margin-top: 50px; padding-top: 20px; border-top: 1px solid rgba(168, 218, 220, 0.2); text-align: center; font-size: 0.85rem; opacity: 0.7;">
+            <a href="blog.html" style="color: var(--teal); text-decoration: none; margin-right: 12px; padding: 8px 4px; display: inline-block;">← Tous les articles</a>
+            <a href="a-propos.html" style="color: var(--teal); text-decoration: none; margin-right: 12px; padding: 8px 4px; display: inline-block;">À propos</a>
+            <a href="politique-confidentialite.html" style="color: var(--teal); text-decoration: none; padding: 8px 4px; display: inline-block;">Politique de confidentialité</a>
+        </div>
+
+        <div class="footer">© 2026 AUKLM.APP — LES DONNÉES AU SERVICE DU CALME</div>
+    </div>
+
+    <script src="common.js"></script>
+</body>
+</html>

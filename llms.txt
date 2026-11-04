@@ -15,6 +15,7 @@ AuKLM est un site gratuit et anonyme qui permet à chacun de signaler en quelque
 
 ## Blog
 
+- [Rue calme à Paris : quel type de rue choisir ?](https://auklm.app/blog-rue-calme-paris.html): Score de calme de 3 946 rues parisiennes par type de voie (boulevard, pont, quai, place, rue, villa, impasse…) : les axes sont trois à quatre fois plus souvent bruyants (4 novembre 2026)
 - [Quand faire son marché à Paris pour éviter la foule ?](https://auklm.app/blog-quand-faire-son-marche.html): Analyse des 72 marchés alimentaires parisiens : jours, horaires, plus grands marchés et quartiers calmes alentour (15 octobre 2026)
 - [Quel est l'arrondissement le plus calme de Paris ?](https://auklm.app/blog-arrondissements-calmes.html): Classement des 20 arrondissements par score de calme moyen (10 septembre 2026)
 - [Le score de calme de 4 000 rues parisiennes](https://auklm.app/blog-carte-calme-paris.html): Méthode de croisement des données ouvertes (Bruitparif, OpenStreetMap, Ville de Paris) et enseignements (31 juillet 2026)
